@@ -22,7 +22,7 @@
 <p>When you tap Save, the app asks for permission to add the image to your Photos library. It does not read your library.</p>
 
 <h2>AI edits</h2>
-<p>The AI editor is the only feature that sends an image off your device, and only when you tap Apply. The image you are editing, the area you marked (if any) and the instruction you typed are sent to our server, which passes them to Google's Gemini API to make the edit and returns the result to your phone. Our server does not keep the image, the instruction or the result. Google processes them under its API terms: <a href="https://ai.google.dev/gemini-api/terms">ai.google.dev/gemini-api/terms</a>. Do not send images containing information you do not want processed this way.</p>
+<p>The AI editor is the only feature that sends an image off your device, and only when you tap Apply. The image you are editing, a second photo if you added one, the area you marked (if any) and the instruction you typed are sent to our server, which passes them to an AI image model to make the edit and returns the result to your phone. The model is run by Cloudflare (Workers AI) or by Google (Gemini API). Our server does not keep the image, the instruction or the result. Cloudflare and Google process them under their own terms: <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a> and <a href="https://ai.google.dev/gemini-api/terms">ai.google.dev/gemini-api/terms</a>. Do not send images containing information you do not want processed this way.</p>
 
 <h2>Purchases and tokens</h2>
 <p>Subscriptions and token packs are sold and billed by Apple. We never see your name, email address or payment details.</p>
